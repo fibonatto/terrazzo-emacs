@@ -1,0 +1,134 @@
+#+TITLE: Org Mode Visual Test
+#+AUTHOR: Test Suite
+#+DATE: 2026-10-23
+#+OPTIONS: toc:2 num:t
+#+STARTUP: showall
+
+* TODO Test heading with TODO
+:PROPERTIES:
+:ID:       test-heading-001
+:CUSTOM_ID: todo-test
+:STATUS:   pending
+:END:
+
+This document tests the rendering of common Org Mode elements in a single buffer.
+
+** DONE Completed task
+CLOSED: [2026-10-22 Thu]
+
+** TODO Task with metadata
+SCHEDULED: <2026-10-25 Sun>
+DEADLINE: <2026-10-30 Fri>
+
+* Text formatting and links
+
+This paragraph contains *bold text*, /italic text/, _underlined text_, +strikethrough text+, and =inline code=.
+
+External link: [[https://orgmode.org/][Org Mode official website]].
+
+Internal link: [[#todo-test][Jump to TODO heading]].
+
+A footnote reference appears here.[fn:1]
+
+* Quote block
+
+#+begin_quote
+Simplicity is prerequisite for reliability.
+
+The goal of this document is to test typography, spacing, indentation, and the visual hierarchy of rendered Org Mode elements.
+#+end_quote
+
+* Nested lists
+
+- Programming languages
+  - Compiled languages
+    - C
+    - Rust
+    - Haskell
+  - Interpreted languages
+    - JavaScript
+    - Common Lisp
+- Tools
+  - Editors
+    - Emacs
+    - Neovim
+  - Terminals
+    - Kitty
+    - Ghostty
+
+* Checkboxes
+
+- [X] Create the test document
+- [X] Include all required Org elements
+- [ ] Inspect table rendering
+- [ ] Inspect nested list indentation
+- [ ] Verify footnote navigation
+- [ ] Verify mathematical rendering
+
+* Table
+
+#+NAME: org-table-widget
+
+| Component    | Expected behavior        | Status  |
+|--------------+--------------------------+---------|
+| Headings     | Hierarchical typography  | Pending |
+| Tables       | Aligned columns          | Pending |
+| Links        | Distinct link styling    | Pending |
+| Footnotes    | Reference and definition | Pending |
+| Quote blocks | Indented quotation       | Pending |
+| Checkboxes   | Visible task states      | Pending |
+| Math         | Correct formula layout   | Pending |
+
+
+#+NAME: org-table-widget
+
+| Component        | Expected behavior                                 | Configuration area      | Priority | Status  | Notes                                                   |
+|------------------+---------------------------------------------------+-------------------------+----------+---------+---------------------------------------------------------|
+| Headings         | Hierarchical typography with distinct levels      | org-modern              | High     | Pending | Test all heading levels from level one to level six     |
+| Tables           | Aligned columns with readable spacing             | org-table-widget        | High     | Pending | Check wide tables and horizontal alignment              |
+| Links            | Distinct colors and consistent visual styling     | org-modern              | Medium   | Pending | Test internal links and external URLs                   |
+| Footnotes        | Clear references and readable definitions         | Org mode                | Medium   | Pending | Verify numbering and placement of definitions           |
+| Quote blocks     | Indented text with clear visual separation        | Org mode                | Medium   | Pending | Check multiline paragraphs and long quotations          |
+| Checkboxes       | Visible states for completed and pending tasks    | Org mode                | Medium   | Pending | Test checked, unchecked, and partially completed items  |
+| Math             | Correct rendering of inline and display formulas  | LaTeX preview           | High     | Pending | Verify fractions, subscripts, superscripts, and symbols |
+| Source blocks    | Syntax highlighting and readable indentation      | Font Lock / Tree-sitter | High     | Pending | Test C, Rust, Lisp, and other supported languages       |
+| Inline code      | Distinct monospace font and background            | org-modern              | Medium   | Pending | Check commands, identifiers, and short expressions      |
+| Lists            | Consistent indentation and nested item alignment  | Org mode                | Medium   | Pending | Test three or more levels of nested lists               |
+| TODO keywords    | Visually distinct task states                     | Org mode                | Medium   | Pending | Compare TODO, NEXT, WAITING, and DONE                   |
+| Property drawers | Structured metadata with clear boundaries         | Org mode                | Low      | Pending | Verify visibility and indentation of property values    |
+| Source languages | Language labels and consistent block presentation | org-modern              | Medium   | Pending | Compare different languages and block sizes             |
+| Horizontal rules | Consistent separation between document sections   | Org mode                | Low      | Pending | Check spacing above and below the separator             |
+| Timestamps       | Readable dates and scheduling information         | Org mode                | Low      | Pending | Test active dates, deadlines, and scheduled tasks       |
+| Nested tables    | Stable layout when surrounding content is complex | Org mode                | Low      | Pending | Check tables near lists, headings, and source blocks    |
+| Long identifiers | No unexpected clipping or excessive wrapping      | Font / display engine   | High     | Pending | Test long paths, package names, and identifiers         |
+| Wide content     | Predictable behavior beyond the window width      | Display / window        | High     | Pending | Verify horizontal scrolling and column visibility       |
+| Unicode          | Correct alignment of accented and non-ASCII text  | Font configuration      | Medium   | Pending | Test Portuguese characters and mathematical symbols     |
+| Export           | Consistent formatting in HTML and PDF output      | Org export              | Medium   | Pending | Compare exported output with the Emacs buffer           |
+
+* Mathematics
+
+Inline formula: \(E = mc^2\).
+
+A more complex expression:
+
+  #+BEGIN_SRC math
+   𝑛
+  ───
+  ╲         𝑛(𝑛 + 1)
+  ╱⎽⎽   𝑖 = ————————
+  𝑖 = 1         2
+#+END_SRC
+
+* Footnotes
+
+[fn:1] This is the footnote definition. It tests reference placement, navigation, and the visual separation between the main text and the footnote section.
+
+* Final section
+
+This section tests the rendering of content following multiple different block types.
+
+#+begin_quote
+A good rendering should preserve structure without making the document visually noisy.
+#+end_quote
+
+End of visual test.
